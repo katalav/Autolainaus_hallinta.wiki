@@ -6,4 +6,21 @@ Jos palvelin asennetaan Linux-alustalle, tarvitaan jakelukohtainen asennus, Esim
 https://docs.vultr.com/how-to-install-postgresql-on-debian-12
 
 # Käyttäjätunnukset
-Sovelluksenkäyttämistä varten palvelimelle luodaan käyttäjätunnus `autolainaus`. Sen asetukset 
+Sovelluksenkäyttämistä varten palvelimelle luodaan käyttäjätunnus `autolainaus`. Sen asetukset ovat seuraavat: 
+
+```sql
+-- Role: autolainaus
+-- DROP ROLE IF EXISTS autolainaus;
+
+CREATE ROLE autolainaus WITH
+  LOGIN
+  NOSUPERUSER
+  INHERIT
+  NOCREATEDB
+  NOCREATEROLE
+  NOREPLICATION
+  NOBYPASSRLS
+  ENCRYPTED PASSWORD 'SCRAM-SHA-256$4096:rVRhOtXm8vD5zzFE0JGkfw==$l86pcW9FrsE483D5cIaiSf5zAWD+Yd8K3WvSnzGbHOw=:WkxjgIDBrgUpjMA3OfCcLpM5yQwXdU0yAYsizBuNqwE=';
+
+COMMENT ON ROLE autolainaus IS 'Autolainaus-sovelluksen käyttäjätunnus autolainaus-tietokantaan.';
+```
