@@ -241,3 +241,86 @@ COMMENT ON COLUMN public.lainaus.lainausaika
 COMMENT ON COLUMN public.lainaus.palautus
     IS 'palautuksen päivämäärä ja kellonaika';
 ```
+
+## Näkymät
+Reportit ja osa käyttöliittymän liitoista perustuu näkymiin. Sovellus tarvitsee seuraavat näkymät:
+
+### Ajossa-näkymä
+
+```sql
+-- View: public.ajossa
+
+-- DROP VIEW public.ajossa;
+
+CREATE OR REPLACE VIEW public.ajossa
+ AS
+ SELECT lainaus.rekisterinumero,
+    lainaaja.ryhma,
+    (lainaaja.etunimi::text || ' '::text) || lainaaja.sukunimi::text AS kuljettaja
+   FROM lainaaja
+     JOIN lainaus ON lainaaja.hetu = lainaus.hetu
+  WHERE lainaus.palautus IS NULL;
+
+ALTER TABLE public.ajossa
+    OWNER TO postgres;
+
+GRANT SELECT ON TABLE public.ajossa TO autolainaus;
+GRANT ALL ON TABLE public.ajossa TO postgres;
+```
+
+# Vapaana-näkymä
+```sql
+-- View: public.vapaana
+
+-- DROP VIEW public.vapaana;
+
+CREATE OR REPLACE VIEW public.vapaana
+ AS
+ SELECT rekisterinumero,
+    merkki,
+    malli,
+    henkilomaara
+   FROM auto
+  WHERE NOT (rekisterinumero::text IN ( SELECT ajossa.rekisterinumero
+           FROM ajossa))
+  ORDER BY rekisterinumero;
+
+ALTER TABLE public.vapaana
+    OWNER TO postgres;
+
+GRANT SELECT ON TABLE public.vapaana TO autolainaus;
+GRANT ALL ON TABLE public.vapaana TO postgres;
+```
+
+### Ajopäiväkirja
+```sql
+-- View: public.ajopaivakirja
+
+-- DROP VIEW public.ajopaivakirja;
+
+CREATE OR REPLACE VIEW public.ajopaivakirja
+ AS
+ SELECT lainaus.rekisterinumero,
+    auto.merkki,
+    lainaus.hetu,
+    lainaaja.sukunimi,
+    lainaaja.etunimi,
+    lainaaja.ryhma AS "ryhmä",
+    lainaus.lainausaika AS otto,
+    lainaus.palautus
+   FROM auto
+     JOIN lainaus ON auto.rekisterinumero::text = lainaus.rekisterinumero::text
+     JOIN lainaaja ON lainaus.hetu = lainaaja.hetu
+  ORDER BY lainaus.lainausaika DESC;
+
+ALTER TABLE public.ajopaivakirja
+    OWNER TO postgres;
+COMMENT ON VIEW public.ajopaivakirja
+    IS 'ajopäiväkirja kaikista autoista ja ajoista';
+
+GRANT SELECT ON TABLE public.ajopaivakirja TO autolainaus;
+GRANT ALL ON TABLE public.ajopaivakirja TO postgres;
+
+
+```
+
