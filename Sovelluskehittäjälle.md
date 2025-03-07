@@ -1,0 +1,34 @@
+# Sovelluksen rakenne
+
+Sovellus on **Python 3.12** versiolla kirjoitettu **PySide6**-sovellus. Se on muokattu ajettavaksi **PyInstaller**-ohjelmalla ja siitä on tehty **NSIS**-asennuspaketti. Sovelluksen lähdekoodi on tallennettu tähän repositoriioon. Mukana ovat PyInstallerin ja NSIS: n konfiguraatiotiedostot. Lähdekoodi koostuu seuraavista tiedostoista ja hakemistoista: 
+
+| Tiedosto tai hakemisto | Käyttötarkoitus |
+|---|---|
+`administrative.py` | Varsinainen ohjelma 
+`administrative_ui.py` | Sovelluksen käyttöliittymä Python-muodossa
+`administrative.ui` | Sovelluksen käyttöliittymä QtDesigner-muodossa
+`aboutDialog_ui.py` | Tietoja ohjelmasta -dialogin käyttöliittymä Python-muodossa
+`aboutDialog.ui` | Tietoja ohjelmasta -dialogin käyttöliittymä QtDesigner-muodossa
+`settingsDialog_ui.py` | Asetusdialogi käyttöliittymä Python-muodossa
+`settingsDialog.ui` | Asetusdialogi käyttöliittymä QtDesigner-muodossa
+`setting.json` | Tietokantayhteyden asetukset
+`lendingModules` | Hakemistossa on sovelluksen käyttämät Python-moduulit
+
+
+
+## Moduulit 
+Sovellusta varten on luotu moduulit, joita käytetään sekä asiakas- että hallintasovelluksessa. Moduulien nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta: 
+
+| Moduulin nimi | Käyttötarkoitus |
+|---|---|
+`dbOperations.py` | Tietokantaoperaattorit: haku, lisäys, käivitys ja poisto
+`cipher.py` | Tietokantayhteyden salasanan salaus ja purkaminen
+
+
+## Tarvittavat kirjastot 
+Sovellus käyttää PySide6:n kirjastoja käyttöliittymän tuottamiseen. Tietokantaoperaatiossa käytetään Psycopq2-kirjastoa ja salauksessa cryptography- kirjastoa. Tarkemmat tiedot ilmenevät `requirements.txt` tiedostosta. 
+
+## Toimenpiteet repositorion kloonaamisen jälkeen
+Kun repositorio on kloonattu tai siitä on luotu fork, tehdään ohjelmistoympäristön vaatimat asetukset. Sovellus on kirjoitettu `Python 3.12.3`-versiolla. Sitä varten luodaan virtuaaliympäristä komennolla `python -m venv venv`. Jos koneessa on asennettuna oikea python versio, riittää, että virtuaaliympäristö aktivoidaan komennolla `./Activate.ps1` hakemistossa `venv\scripts`. Jos koneessa on useampia Python-versioita virtuaaliympäristö luodaan komennolla `py -3.12 -m venv venv`. Virtuaali ympäristön aktivoinnin jälkeen on syytä varmistaa tilariviltä, että Visual Stidio Code on ottanut tämän tulkin käyttöön. Jos aktivointi ei onnistu puuttuvien oikeuksien takia, suorita pääkäyttäjä **Powershell**-komento `Set-ExecutionPolicy - ExecutionPolicy RomoteSingned`, joka mahdollistaa paikallisesti tallennettujen PowerShell-skripten suorittamisen.
+
+Kun virtuaaliympäristö on luotu ja otettu käyttöön, asennetaan tarvittavat kirjastot komennolla `pip install -r requirements.txt`. Sovelluksen toiminta testataan suorittamalla  `admininstrative.py`.
