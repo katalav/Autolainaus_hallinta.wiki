@@ -220,6 +220,12 @@ TABLESPACE pg_default;
 ALTER TABLE IF EXISTS public.lainaus
     OWNER to postgres;
 
+REVOKE ALL ON TABLE public.lainaus FROM autolainaus;
+
+GRANT DELETE, INSERT, SELECT, UPDATE ON TABLE public.lainaus TO autolainaus;
+
+GRANT ALL ON TABLE public.lainaus TO postgres;
+
 COMMENT ON TABLE public.lainaus
     IS 'Lainaustapahtuman tiedot';
 
