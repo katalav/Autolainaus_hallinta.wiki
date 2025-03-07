@@ -106,6 +106,12 @@ TABLESPACE pg_default;
 ALTER TABLE IF EXISTS public.lainaaja
     OWNER to postgres;
 
+REVOKE ALL ON TABLE public.lainaaja FROM autolainaus;
+
+GRANT DELETE, INSERT, SELECT, UPDATE ON TABLE public.lainaaja TO autolainaus;
+
+GRANT ALL ON TABLE public.lainaaja TO postgres;
+
 COMMENT ON TABLE public.lainaaja
     IS 'Lainaajan (opiskelija tai opettaja) perustiedot';
 
@@ -121,4 +127,27 @@ COMMENT ON COLUMN public.lainaaja.ryhma
 COMMENT ON COLUMN public.lainaaja.ajokorttiluokka
     IS 'esim AB tai ABCE';
 ```
+### Ajoneuvotyyppi- taulu
 
+```sql
+-- Table: public.ajoneuvotyyppi
+
+-- DROP TABLE IF EXISTS public.ajoneuvotyyppi;
+
+CREATE TABLE IF NOT EXISTS public.ajoneuvotyyppi
+(
+    tyyppi character varying(30) COLLATE pg_catalog."default" NOT NULL,
+    CONSTRAINT ajoneuvotyyppi_pkey PRIMARY KEY (tyyppi)
+)
+
+TABLESPACE pg_default;
+
+ALTER TABLE IF EXISTS public.ajoneuvotyyppi
+    OWNER to postgres;
+
+REVOKE ALL ON TABLE public.ajoneuvotyyppi FROM autolainaus;
+
+GRANT SELECT ON TABLE public.ajoneuvotyyppi TO autolainaus;
+
+GRANT ALL ON TABLE public.ajoneuvotyyppi TO postgres;
+```
