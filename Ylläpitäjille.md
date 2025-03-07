@@ -204,6 +204,7 @@ CREATE TABLE IF NOT EXISTS public.lainaus
     hetu character(11) COLLATE pg_catalog."default" NOT NULL,
     lainausaika time with time zone NOT NULL DEFAULT CURRENT_TIMESTAMP,
     palautus time with time zone,
+    CONSTRAINT lainaus_pk PRIMARY KEY (lainausnumero),
     CONSTRAINT auto_lainaus_fk FOREIGN KEY (rekisterinumero)
         REFERENCES public.auto (rekisterinumero) MATCH SIMPLE
         ON UPDATE NO ACTION
