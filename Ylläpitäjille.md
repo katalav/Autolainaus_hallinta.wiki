@@ -181,6 +181,12 @@ TABLESPACE pg_default;
 ALTER TABLE IF EXISTS public.auto
     OWNER to postgres;
 
+REVOKE ALL ON TABLE public.auto FROM autolainaus;
+
+GRANT DELETE, INSERT, SELECT, UPDATE ON TABLE public.auto TO autolainaus;
+
+GRANT ALL ON TABLE public.auto TO postgres;
+
 COMMENT ON TABLE public.auto
     IS 'Ajoneuvojen perustiedot';
 ```
