@@ -1,4 +1,5 @@
 # Tietokantapalvelin
+
 Tietokanta asennetaan samaan koneeseen hallintaohjelman kanssa tai tarvittaessa erilliselle tietokantapalvelimelle. Sovellus on toteutettu **PostgreSQL 16** -version avulla. Palvelimen asennuspaketti saadaan osoitteesta:
  https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
 
@@ -6,6 +7,7 @@ Jos palvelin asennetaan Linux-alustalle, tarvitaan jakelukohtainen asennus, Esim
 https://docs.vultr.com/how-to-install-postgresql-on-debian-12
 
 # Käyttäjätunnukset
+
 Sovelluksenkäyttämistä varten palvelimelle luodaan käyttäjätunnus `autolainaus`. Sen asetukset ovat seuraavat: 
 
 ```sql
@@ -24,10 +26,12 @@ CREATE ROLE autolainaus WITH
 
 COMMENT ON ROLE autolainaus IS 'Autolainaus-sovelluksen käyttäjätunnus autolainaus-tietokantaan.';
 ```
+
 > 🎗️ Esimerkissä näkyy salakirjoitettu salasana. Tunnukselle määritellään jokin salasana, joka annetaan myöhemmin hallintaohjelman asetukset valikosta itse sovellukselle, joka tallentaa sen `settings.json`-tiedostoon salattuna.
 Salausavain on kovakoodattuna sovelluksessa.
 
 ## Tietokannan luominen
+
 ```sql
 -- Database: autolainaus
 
@@ -49,6 +53,7 @@ COMMENT ON DATABASE autolainaus
 ```
 
 ## Taulujen luominen
+
 Taulujen luominen pitää tehdä käsimallin mukaisessa järjestyksessä. Seuraavat skriptit noudattavat tätä järjestystä.
 
 ### Ryhma-taulu
@@ -243,6 +248,7 @@ COMMENT ON COLUMN public.lainaus.palautus
 ```
 
 ## Näkymät
+
 Reportit ja osa käyttöliittymän liitoista perustuu näkymiin. Sovellus tarvitsee seuraavat näkymät:
 
 ### Ajossa-näkymä
@@ -269,6 +275,7 @@ GRANT ALL ON TABLE public.ajossa TO postgres;
 ```
 
 # Vapaana-näkymä
+
 ```sql
 -- View: public.vapaana
 
@@ -293,6 +300,7 @@ GRANT ALL ON TABLE public.vapaana TO postgres;
 ```
 
 ### Ajopäiväkirja
+
 ```sql
 -- View: public.ajopaivakirja
 
@@ -320,7 +328,5 @@ COMMENT ON VIEW public.ajopaivakirja
 
 GRANT SELECT ON TABLE public.ajopaivakirja TO autolainaus;
 GRANT ALL ON TABLE public.ajopaivakirja TO postgres;
-
-
 ```
 
