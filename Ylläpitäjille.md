@@ -48,3 +48,77 @@ COMMENT ON DATABASE autolainaus
     IS 'Rasekon auto-osaston ajopäiväkirja sovellus';
 ```
 
+## Taulujen luominen
+Taulujen luominen pitää tehdä käsimallin mukaisessa järjestyksessä. Seuraavat skriptit noudattavat tätä järjestystä.
+
+### Ryhma-taulu
+
+```sql
+-- Table: public.ryhma
+
+-- DROP TABLE IF EXISTS public.ryhma;
+
+CREATE TABLE IF NOT EXISTS public.ryhma
+(
+    ryhma character varying(50) COLLATE pg_catalog."default" NOT NULL,
+    vastuuhenkilo character varying(50) COLLATE pg_catalog."default",
+    CONSTRAINT ryhma_pk PRIMARY KEY (ryhma)
+)
+
+TABLESPACE pg_default;
+
+ALTER TABLE IF EXISTS public.ryhma
+    OWNER to postgres;
+
+COMMENT ON TABLE public.ryhma
+    IS 'Opiskelijan luokka ';
+
+COMMENT ON COLUMN public.ryhma.ryhma
+    IS 'Ryhmän nimi, esim auto22B tai lähiesimies';
+
+COMMENT ON COLUMN public.ryhma.vastuuhenkilo
+    IS 'Vastuuopettaja tai lähiesimies';
+```
+### Lainaaja-taulu
+
+```sql
+-- Table: public.lainaaja
+
+-- DROP TABLE IF EXISTS public.lainaaja;
+
+CREATE TABLE IF NOT EXISTS public.lainaaja
+(
+    hetu character(11) COLLATE pg_catalog."default" NOT NULL,
+    sahkoposti character varying(30) COLLATE pg_catalog."default" NOT NULL,
+    etunimi character varying(50) COLLATE pg_catalog."default" NOT NULL,
+    sukunimi character varying(50) COLLATE pg_catalog."default" NOT NULL,
+    ryhma character varying(50) COLLATE pg_catalog."default" NOT NULL,
+    ajokorttiluokka character varying(6) COLLATE pg_catalog."default" NOT NULL,
+    CONSTRAINT lainaaja_pk PRIMARY KEY (hetu),
+    CONSTRAINT ryhma_lainaaja_fk FOREIGN KEY (ryhma)
+        REFERENCES public.ryhma (ryhma) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION
+)
+
+TABLESPACE pg_default;
+
+ALTER TABLE IF EXISTS public.lainaaja
+    OWNER to postgres;
+
+COMMENT ON TABLE public.lainaaja
+    IS 'Lainaajan (opiskelija tai opettaja) perustiedot';
+
+COMMENT ON COLUMN public.lainaaja.hetu
+    IS 'kansallinen henkilötunnus';
+
+COMMENT ON COLUMN public.lainaaja.sahkoposti
+    IS 'Rasekon sähköpostiosoite';
+
+COMMENT ON COLUMN public.lainaaja.ryhma
+    IS 'ryhmän nimi esim. auto22B';
+
+COMMENT ON COLUMN public.lainaaja.ajokorttiluokka
+    IS 'esim AB tai ABCE';
+```
+
