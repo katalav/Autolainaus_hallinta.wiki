@@ -69,3 +69,5 @@ _Käyttäjä poistetaan valitsemalla jokin tieto käyttäjän riviltä (1) ja pa
 
 ![Näyttökuva 2025-03-14 202013](https://github.com/user-attachments/assets/ce90d7ce-7cd8-414f-af5a-3c711ddaf39e)
 
+_Ajoneuvo poistetaan valitsemalla jokin solu auton riviltä (1) ja painamalla sen jälkeen_ `Poista`_-painiketta (2)._
+
