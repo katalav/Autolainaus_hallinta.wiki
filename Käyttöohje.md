@@ -47,7 +47,7 @@ _Ajoneuvon perustiedot (1), kuvan lisäyspainike (2) ja tallennuspainike (3)_
 
 Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan käyttää `jpg`- ja `png`- kuvia. Sovellus etsii kuvia oletuksena käyttäjän `Kuvat`-kansiosta.
 
-![Näyttökuva 2025-03-14 194110](https://github.com/user-attachments/assets/e8d9242f-9340-465a-bd78-47686e8a3baf)
+![Näyttökuva 2025-03-14 195651](https://github.com/user-attachments/assets/79bdfe4c-9edb-46c3-ac53-983f5e382bdf)
 
 
 ## Raportit
