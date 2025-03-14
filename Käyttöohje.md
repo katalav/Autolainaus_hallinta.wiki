@@ -42,7 +42,8 @@ _Virheilmoitus joka kertoo, että lainaajan tiedot on jo tietokannassa. Virheilm
 
 ## Raportit
 
-![Näyttökuva 2025-03-14 170020](https://github.com/user-attachments/assets/f75172ea-db09-4495-8caf-cf95e9d71857)
+![Näyttökuva 2025-03-14 170020](https://github.com/user-attachments/assets/03c5e1ab-d73f-4416-bf2c-4fef76a89318)
+
 
 
 ## Käyttäjien ja autojen poistaminen
