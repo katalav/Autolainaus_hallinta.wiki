@@ -53,7 +53,7 @@ Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan kä
 ## Raportit
 Raportit ovat suodatettavia näkymiä ajopäiväkirjaan. Tietokantaan tallentuvat autojen lainaus- ja palautusajat sekä kenella auto on ollut käytössä. Raporttisivu näyttää seuraavalta
 
-![Näyttökuva 2025-03-14 170020](https://github.com/user-attachments/assets/03c5e1ab-d73f-4416-bf2c-4fef76a89318)
+![Näyttökuva 2025-03-14 170020](https://github.com/user-attachments/assets/41dfdae2-75a4-4380-950a-19c67f283b54)
 
 
 
