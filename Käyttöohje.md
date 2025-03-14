@@ -42,7 +42,16 @@ Autosta syötetään merkki- ja mallitiedot sekä henkilömäärä. Automaattiva
 ![Näyttökuva 2025-03-14 165943](https://github.com/user-attachments/assets/f5fac578-9c67-4cf1-aa09-48aedc01e265)
 
 _Ajoneuvon perustiedot (1), kuvan lisäyspainike (2) ja tallennuspainike (3)_
+
+## Auton kuvan lisääminen
+
+Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan käyttää `jpg`- ja `png`- kuvia. Sovellus etsii kuvia oletuksena käyttäjän `Kuvat`-kansiosta.
+
+![Näyttökuva 2025-03-14 194110](https://github.com/user-attachments/assets/e8d9242f-9340-465a-bd78-47686e8a3baf)
+
+
 ## Raportit
+Raportit ovat suodatettavia näkymiä ajopäiväkirjaan. Tietokantaan tallentuvat autojen lainaus- ja palautusajat sekä kenella auto on ollut käytössä. Raporttisivu näyttää seuraavalta
 
 ![Näyttökuva 2025-03-14 170020](https://github.com/user-attachments/assets/03c5e1ab-d73f-4416-bf2c-4fef76a89318)
 
