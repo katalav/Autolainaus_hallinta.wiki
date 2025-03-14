@@ -8,11 +8,19 @@ Ennen sovelluksen käyttöönottoa tarvitaan tiedot tietokantapalvelimen asetuks
 
 ![Näyttökuva 2025-03-14 170621](https://github.com/user-attachments/assets/060ee399-c98f-4ba2-acb0-3f55a86ae313)
 
-_Asetukset avataan avaamalla Asetus-valikosta (1) Muokkaa...(2).
+_Asetukset avataan avaamalla Asetus-valikosta (1) Muokkaa...(2)._
+
+Jos tietokanta on asennettu samaan tietokoneeseen hallintasovelluksen kanssa asetukset ovat seuraavat:
 
 ![Näyttökuva 2025-03-14 171415](https://github.com/user-attachments/assets/03956116-63f1-468c-803e-31560fade347)
+_Tietokantapalvelimen oletusasetukset_
+
+Kysy käytettävä salasana tietopalvelimen pääkäyttäjältä. Salasana tallennetaan tietokoneelle salakirjoitettuna ja syötetään, kun järjestelmä otetaan käyttöön tai jos salasana halutaan tietoturvasyistä muuttaa.
 
 ## Käyttäjien lisääminen
+
+Kirjoita käyttäjän henkilötunnus, nimitiedot ja ajokorttitiedot niille varattuihin kentiin ja paina `Tallenna`-painiketta. Taulukossa näkyvät aiemmin tallennettujen henkilöiden tiedot. Samaa henkilöä ei voi rekisteröidä kahdesti.
+
 ![image](https://github.com/user-attachments/assets/a7757a6e-0b2b-4867-8200-c8449a4ce1c0)
 
 
