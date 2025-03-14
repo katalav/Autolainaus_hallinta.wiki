@@ -55,6 +55,8 @@ Raportit ovat suodatettavia näkymiä ajopäiväkirjaan. Tietokantaan tallentuva
 
 ![Näyttökuva 2025-03-14 170020](https://github.com/user-attachments/assets/41dfdae2-75a4-4380-950a-19c67f283b54)
 
+_Raporttityypin valinta (1) mahdollistaa valinnan aikajärjestykseen lajitelluista ajotiedoista_ (`Ajopaivakirja`) _tai autoittain lajitellusta ajopäiväkirjasta _(`Autoittain`)_. Raportteja voi tarkastella tietystä päivämäärästä alkaen (2) ja haluttuun päivämäärään asti (3). Oletuksena rajaus on vuoden alusta kuluvaan päivään. Tarvittaessa tulokset voidaan rajata tietyyn henkilöön henkilötunnuksen perusteella (4), tai tiettyyn autoon rekisterinumeron perusteella (5). Sekä henkilö- että autorajoitusta voi käyttää samanaikaisesti. Yhdessä aikarajausten kanssa voidaan selvittää esim. tietyn auton käyttöä haluttuna päivänä._
+
 
 
 ## Käyttäjien ja autojen poistaminen
