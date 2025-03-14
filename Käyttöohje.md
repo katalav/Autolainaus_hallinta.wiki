@@ -7,7 +7,8 @@
 ![Näyttökuva 2025-03-14 171415](https://github.com/user-attachments/assets/03956116-63f1-468c-803e-31560fade347)
 
 ## Käyttäjien lisääminen
-![Näyttökuva 2025-03-14 165927](https://github.com/user-attachments/assets/febf0257-cf8e-4d85-afc6-251abf9a13eb)
+![image](https://github.com/user-attachments/assets/a7757a6e-0b2b-4867-8200-c8449a4ce1c0)
+
 
 
 ## Autojen lisääminen
