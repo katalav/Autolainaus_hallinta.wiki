@@ -13,6 +13,7 @@ _Asetukset avataan avaamalla Asetus-valikosta (1) Muokkaa...(2)._
 Jos tietokanta on asennettu samaan tietokoneeseen hallintasovelluksen kanssa asetukset ovat seuraavat:
 
 ![Näyttökuva 2025-03-14 171415](https://github.com/user-attachments/assets/03956116-63f1-468c-803e-31560fade347)
+
 _Tietokantapalvelimen oletusasetukset_
 
 Kysy käytettävä salasana tietopalvelimen pääkäyttäjältä. Salasana tallennetaan tietokoneelle salakirjoitettuna ja syötetään, kun järjestelmä otetaan käyttöön tai jos salasana halutaan tietoturvasyistä muuttaa.
