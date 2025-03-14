@@ -21,7 +21,7 @@ Kysy käytettävä salasana tietopalvelimen pääkäyttäjältä. Salasana talle
 
 Kirjoita käyttäjän henkilötunnus, nimitiedot ja ajokorttitiedot niille varattuihin kentiin ja paina `Tallenna`-painiketta. Taulukossa näkyvät aiemmin tallennettujen henkilöiden tiedot. Samaa henkilöä ei voi rekisteröidä kahdesti.
 
-![image](https://github.com/user-attachments/assets/a7757a6e-0b2b-4867-8200-c8449a4ce1c0)
+![Näyttökuva 2025-03-14 181516](https://github.com/user-attachments/assets/40a296ce-b03f-43e3-9857-6767a61cb864)
 
 
 
