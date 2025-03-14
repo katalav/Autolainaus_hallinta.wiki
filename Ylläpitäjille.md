@@ -331,3 +331,4 @@ GRANT ALL ON TABLE public.autoittain TO postgres;
 
 ``` 
 
+Käy Lisäämässä Ajoneuvoyyppi tauluun tarvittavat ajoneuvo mallit käsin. 
