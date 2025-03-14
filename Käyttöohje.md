@@ -61,3 +61,5 @@ _Raporttityypin valinta (1) mahdollistaa valinnan aikajärjestykseen lajitelluis
 
 ## Käyttäjien ja autojen poistaminen
 
+Käyttäjän tai auton voi poistaa ainoastaan silloin, kun tietokannassa ei ole lainaustapahtumia, joissa auto tai käyttäjä olisi osallisena. Tästä syystä käyttäjien ja ajoneuvojen poistaminen tehdään vasta ajopäiväkirjojen arkistoinnin jälkeen. Arkistointi tehdään tietokannan hallintajärjestemän kautta ja siitä vastaa tietokannan pääkäyttäjä.
+
