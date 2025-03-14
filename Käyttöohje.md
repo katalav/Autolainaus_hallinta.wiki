@@ -37,9 +37,11 @@ _Virheilmoitus joka kertoo, että lainaajan tiedot on jo tietokannassa. Virheilm
 
 ## Autojen lisääminen
 
+Autosta syötetään merkki- ja mallitiedot sekä henkilömäärä. Automaattivaihteistolla varustetuissa autoissa rastitetaan automaatti vaihtoehto. Lisätietona merkitään auton vastuuhenkilön nimi. Sen ei tarvitse olla tietokannassa, vaan kyseessä on vapaamuotoinen tieto. Ruudun alareunassa olevassa taulukossa näkyvät aiemmin syötettyjen ajoneuvojen tiedot
+
 ![Näyttökuva 2025-03-14 165943](https://github.com/user-attachments/assets/f5fac578-9c67-4cf1-aa09-48aedc01e265)
 
-
+_Ajoneuvon perustiedot (1), kuvan lisäyspainike (2) ja tallennuspainike (3)_
 ## Raportit
 
 ![Näyttökuva 2025-03-14 170020](https://github.com/user-attachments/assets/03c5e1ab-d73f-4416-bf2c-4fef76a89318)
