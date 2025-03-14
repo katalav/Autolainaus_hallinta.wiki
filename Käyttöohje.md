@@ -23,6 +23,12 @@ Kirjoita käyttäjän henkilötunnus, nimitiedot ja ajokorttitiedot niille varat
 
 ![Näyttökuva 2025-03-14 181516](https://github.com/user-attachments/assets/40a296ce-b03f-43e3-9857-6767a61cb864)
 
+Jos henkilön tiedot ovat jo olemassa, ohjelma antaa virheilmoituksen:
+
+![Näyttökuva 2025-03-14 181847](https://github.com/user-attachments/assets/6a37fc46-9a2b-4752-a4a7-00fadadeb91f)
+_Virheilmoitus joka kertoo, että lainaajan tiedot on jo tietokannassa. Virheilmoitus kuitanaat painamalla_ `OK´ _jonka nimi on_ `Show Details...`. _Se näyttää ruudun jossa on tietokantapalvelimen antama englannin kielinen virheilmoitus. Sen saa piiloon painamalla painiketta_ `Hide Details`.
+
+
 
 
 ## Autojen lisääminen
