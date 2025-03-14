@@ -65,4 +65,7 @@ Käyttäjän tai auton voi poistaa ainoastaan silloin, kun tietokannassa ei ole 
 
 ![Näyttökuva 2025-03-14 201356](https://github.com/user-attachments/assets/f448ecd9-2df4-4af9-b1ff-fae5af0b843c)
 
-_Käyttäjä poistetaan valitsemalla jokin tieto käyttäjän riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2).
+_Käyttäjä poistetaan valitsemalla jokin tieto käyttäjän riviltä (1) ja painamalla sen jälkeen_ `Poista` _-painiketta (2)._
+
+![Näyttökuva 2025-03-14 202013](https://github.com/user-attachments/assets/ce90d7ce-7cd8-414f-af5a-3c711ddaf39e)
+
