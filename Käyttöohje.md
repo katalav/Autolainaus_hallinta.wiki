@@ -13,7 +13,7 @@
 
 ## Autojen lisääminen
 
-![Näyttökuva 2025-03-14 165943](https://github.com/user-attachments/assets/940100ec-0346-493d-a4e4-de2b5a82063a)
+![Näyttökuva 2025-03-14 165943](https://github.com/user-attachments/assets/f5fac578-9c67-4cf1-aa09-48aedc01e265)
 
 
 ## Raportit
