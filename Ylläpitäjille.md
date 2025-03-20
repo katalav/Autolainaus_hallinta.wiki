@@ -226,7 +226,7 @@ Reportit ja osa käyttöliittymän liitoista perustuu näkymiin. Sovellus tarvit
 
 ```sql
 
-CREATE OR REPLACE VIEW public.vapaana
+CREATE OR REPLACE VIEW public.ajossa
  AS
    SELECT lainaus.rekisterinumero,
  	merkki,
