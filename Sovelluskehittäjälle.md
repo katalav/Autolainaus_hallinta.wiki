@@ -21,7 +21,7 @@ Sovellusta varten on luotu moduulit, joita käytetään sekä asiakas- että hal
 
 | Moduulin nimi | Käyttötarkoitus |
 |---|---|
-`dbOperations.py` | Tietokantaoperaattorit: haku, lisäys, käivitys ja poisto
+`dbOperations.py` | Tietokantaoperaattorit: haku, lisäys, päivitys ja poisto
 `cipher.py` | Tietokantayhteyden salasanan salaus ja purkaminen
 
 
