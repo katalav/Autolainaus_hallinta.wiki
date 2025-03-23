@@ -85,3 +85,4 @@ coll = COLLECT(
     name='administrative',
 )
 ```
+Konfiguraatiotiedostossa olevaan `datas`-listaan lisätään tarvittavat lisätiedostot, kuten asetustiedostot jne. Tiedostota saadaan myös poistettua Python-konsoli lopullisesta versiosta.
