@@ -86,3 +86,9 @@ coll = COLLECT(
 )
 ```
 Konfiguraatiotiedostossa olevaan `datas`-listaan lisätään tarvittavat lisätiedostot, kuten asetustiedostot jne. Tiedostota saadaan myös poistettua Python-konsoli lopullisesta versiosta.
+
+### tiedostojen lisääminen asennuspakettin 
+
+Seuraavassa kuvassa näkyy pyinstallerin luoma `dish`-hakemisto resursien hallinnasta katsottuna. Sovelluksen vaatimat kirjastot ja moduulit on pakattu `_internal`-kansioon `.pyd`-muodossa. Sovelluksen koodi on käännetty `exe`-tiedostoksi `admininstrative.exe`. Asetustiedosto `settings.json` on luotu sovelluksesta käsin. Se olisi voitu myös kopioida käännöksen yhteydessä lisäämällä `datas=[]`-listaan tiedoston nimi ja suhteellinen polku suhdeessa `.exe`-tiedostoon. Nimi ja polku määritellään monikkona (tuple), esim, `datas=[(`settings.json, '.')]`. 
+
+Reurssit, kuten kuva- ja äänitiedostot kannattaa tallentaa saman nimiseen kansioon, kuin mitä lähdekoodissa on käytetty. Esim. `noPicture.png`, joka sijaitsee repositorion `uiPictures`-kansiossa voidaan kopioida sovellukseen seuraavalla monikolla `('uiPictures\noPicture.png', '\uipictures')`. Jokerimerkkien avulla voidaan kopioida kaikki tietyn tyyppiset tiedostot, esim. png-kuvatiedostot `('uiPictures\*.png', '\uipictures')`
