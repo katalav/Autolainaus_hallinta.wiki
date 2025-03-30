@@ -97,4 +97,4 @@ Sovellus ei kuitenkaan aina osaa hakea tiedostoja `_internal`-kansiosta. Autolai
 
 # Asennusohjelman rakentaminen
 
-Sovelluksen asentaminen tapahtuu **NSIS**-ohjelman avulla. Repositoriossa on `template.nsi`-skripti, joka sisältää tarvittavat tiedot varsinaisen asennusskriptin rakentamiseen. Varsinainen asennusskripti on `administrative.nsi`. Asiakasohjelman repositoriossa (https://github.com/katalav/Autolainaus_asiakas/wiki/Sovelluskehitt%C3%A4jille) on vastaavat asennusskriptit.
+Sovelluksen asentaminen tapahtuu **NSIS**-ohjelman avulla. Repositoriossa on `template.nsi`-skripti, joka sisältää tarvittavat tiedot varsinaisen asennusskriptin rakentamiseen. Varsinainen asennusskripti on `administrative.nsi`. Asiakasohjelman repositoriossa (https://github.com/katalav/Autolainaus_asiakas) on vastaavat asennusskriptit.
