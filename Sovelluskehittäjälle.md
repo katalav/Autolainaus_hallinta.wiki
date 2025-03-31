@@ -98,3 +98,5 @@ Sovellus ei kuitenkaan aina osaa hakea tiedostoja `_internal`-kansiosta. Autolai
 # Asennusohjelman rakentaminen
 
 Sovelluksen asentaminen tapahtuu **NSIS**-ohjelman avulla. Repositoriossa on `template.nsi`-skripti, joka sisältää tarvittavat tiedot varsinaisen asennusskriptin rakentamiseen. Varsinainen asennusskripti on `administrative.nsi`. Asiakasohjelman repositoriossa (https://github.com/katalav/Autolainaus_asiakas) on vastaavat asennusskriptit.
+
+Asennusskripti käännetään asennusohjelmaksi joko NSIS-ohjelmassa valitsemalla **Compile NSI scripts**. Sovellukselle voi myös tehdä yksinkertaisen asennuspaketin kopioimalla repositorion ´dist\administrative`-hakemiston sisällön ja tekemällä siitä **zip**-pakatun tiedoston ja käyttämällä NSIS-ohjelman toimintoa Ìnstaller based on .ZIP file`.
