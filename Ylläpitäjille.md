@@ -218,50 +218,30 @@ Reportit ja osa käyttöliittymän liitoista perustuu näkymiin. Sovellus tarvit
 ### Ajossa-näkymä
 
 ```sql
+-- View: public.ajossa
+
+-- DROP VIEW public.ajossa;
 
 CREATE OR REPLACE VIEW public.ajossa
  AS
-   SELECT lainaus.rekisterinumero,
- 	merkki,
-	malli,
-	auto.automaatti,
-	henkilomaara,
-        (lainaaja.etunimi::text || ' '::text) || lainaaja.sukunimi::text AS kuljettaja
+ SELECT lainaus.rekisterinumero,
+    auto.merkki,
+    auto.malli,
+    auto.automaatti,
+    auto.henkilomaara,
+    (lainaaja.etunimi::text || ' '::text) || lainaaja.sukunimi::text AS kuljettaja
    FROM lainaaja
-     INNER JOIN lainaus ON lainaaja.hetu = lainaus.hetu
-     INNER JOIN auto ON lainaus.rekisterinumero = auto.rekisterinumero
-   WHERE lainaus.palautus IS NULL;
+     JOIN lainaus ON lainaaja.hetu = lainaus.hetu
+     JOIN auto ON lainaus.rekisterinumero::text = auto.rekisterinumero::text
+  WHERE lainaus.palautus IS NULL;
 
 ALTER TABLE public.ajossa
     OWNER TO postgres;
 
 GRANT SELECT ON TABLE public.ajossa TO autolainaus;
 GRANT ALL ON TABLE public.ajossa TO postgres;
-```
 
-# Vapaana-näkymä
 
-```sql
--- View: public.vapaana
-
--- DROP VIEW public.vapaana;
-
-CREATE OR REPLACE VIEW public.vapaana
- AS
- SELECT rekisterinumero,
-    merkki,
-    malli,
-    henkilomaara
-   FROM auto
-  WHERE NOT (rekisterinumero::text IN ( SELECT ajossa.rekisterinumero
-           FROM ajossa))
-  ORDER BY rekisterinumero;
-
-ALTER TABLE public.vapaana
-    OWNER TO postgres;
-
-GRANT SELECT ON TABLE public.vapaana TO autolainaus;
-GRANT ALL ON TABLE public.vapaana TO postgres;
 ```
 
 ### Ajopäiväkirja
@@ -278,8 +258,8 @@ CREATE OR REPLACE VIEW public.ajopaivakirja
     lainaus.hetu,
     lainaaja.sukunimi,
     lainaaja.etunimi,
-    lainaus.lainausaika AS otto,
-    lainaus.palautus
+    date_trunc('minute'::text, lainaus.lainausaika) AS otto,
+    date_trunc('minute'::text, lainaus.palautus) AS palautus
    FROM auto
      JOIN lainaus ON auto.rekisterinumero::text = lainaus.rekisterinumero::text
      JOIN lainaaja ON lainaus.hetu = lainaaja.hetu
@@ -288,10 +268,12 @@ CREATE OR REPLACE VIEW public.ajopaivakirja
 ALTER TABLE public.ajopaivakirja
     OWNER TO postgres;
 COMMENT ON VIEW public.ajopaivakirja
-    IS 'ajopäiväkirja kaikista autoista ja ajoista';
+    IS 'Ajopäiväkirja kaikista autoista ja ajoista';
 
 GRANT SELECT ON TABLE public.ajopaivakirja TO autolainaus;
 GRANT ALL ON TABLE public.ajopaivakirja TO postgres;
+
+
 ```
 
 ### Ajopäiväkirja autoittain 
