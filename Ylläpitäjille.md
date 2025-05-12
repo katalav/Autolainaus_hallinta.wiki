@@ -172,6 +172,7 @@ COMMENT ON TABLE public.auto
 CREATE TABLE IF NOT EXISTS public.lainaus
 (
     lainausnumero integer NOT NULL DEFAULT nextval('lainaus_lainausnumero_seq'::regclass),
+    tarkoitus character varying(30),
     hetu character(11) COLLATE pg_catalog."default" NOT NULL,
     rekisterinumero character varying(7) COLLATE pg_catalog."default" NOT NULL,
     palautus timestamp without time zone,
