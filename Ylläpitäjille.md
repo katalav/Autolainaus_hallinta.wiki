@@ -343,5 +343,8 @@ GRANT ALL ON TABLE public.autoittain TO postgres;
 
 
 ``` 
+# Toimenpiteet käyttöliittymän asennuksen jälkeen.
 
-Käy Lisäämässä Ajoneuvoyyppi tauluun tarvittavat ajoneuvo mallit käsin. 
+Kun sovellus on asennettu joko asennusohjelman avulla tai pakatusta tiedostosta, käyttäjälle on annettava oikeudet asetustiedostoon `ettings.json` ja auton kuvaan `currentCar.png`. Jos asennus tehdään `Program Files`-tiedostoon käyttöoikeusmuutos tarvitaan. Jos käyttäjän profiiliin kuuluvaan hakemistoon oikeuspäivitystä ei tarvita.
+
+
