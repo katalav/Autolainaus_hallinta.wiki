@@ -82,7 +82,7 @@ ALTER TABLE IF EXISTS public.lainaaja
 
 REVOKE ALL ON TABLE public.lainaaja FROM autolainaus;
 
-GRANT DELETE, INSERT, SELECT, UPDATE ON TABLE public.lainaaja TO autolainaus;
+GRANT DELETE, INSERT, REFERENCES, SELECT, TRIGGER, UPDATE ON TABLE public.lainaaja TO autolainaus;
 
 GRANT ALL ON TABLE public.lainaaja TO postgres;
 
@@ -119,7 +119,7 @@ ALTER TABLE IF EXISTS public.ajoneuvotyyppi
 
 REVOKE ALL ON TABLE public.ajoneuvotyyppi FROM autolainaus;
 
-GRANT SELECT ON TABLE public.ajoneuvotyyppi TO autolainaus;
+GRANT DELETE, INSERT, REFERENCES, SELECT, TRIGGER, UPDATE ON TABLE public.ajoneuvotyyppi TO autolainaus;
 
 GRANT ALL ON TABLE public.ajoneuvotyyppi TO postgres;
 ```
