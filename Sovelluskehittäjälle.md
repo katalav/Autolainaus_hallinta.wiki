@@ -109,3 +109,11 @@ icacls "C:\Program Files\AutolainausHallinta\settings.json" /grant "STARASOFT\Do
 icacls "C:\Program Files\AutolainausHallinta\currentCar.png" /grant "STARASOFT\Domain Users":(m,wdac)
 
 ```
+
+Komentojonoa voi kutsua myös asennusohjelman päätteeksi lisäämällä nsi-skriptiin
+
+```nsis
+!include PostExec.nsh
+ ...
+${PostExec1} giveUserRights.bat
+```
