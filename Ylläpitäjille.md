@@ -198,7 +198,8 @@ GRANT REFERENCES, INSERT, SELECT, UPDATE, DELETE ON TABLE public.lainaus TO auto
 GRANT ALL ON TABLE public.lainaus TO postgres;
 ```
 
-#Tarkoitus
+### Tarkoitus- taulu
+
 ```sql
 -- Table: public.tarkoitus
 
